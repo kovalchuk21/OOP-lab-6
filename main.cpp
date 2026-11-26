@@ -42,7 +42,7 @@ int main()
 
     const std::vector<std::string> head = {"Object", "Call", "Voltage", "Current"};
 
-    PrintBox("<------- DYNAMIC POLYMORPHISM: GetCurrent() (VARIANT 10) ------->");
+    PrintBox("<------- DYNAMIC POLYMORPHISM: GetCurrent() ------->");
 
     PrintBox("Testing call through pointer VoltageSource *");
     std::vector<std::vector<std::string>> rows;
